@@ -1,0 +1,27 @@
+{
+  "name": "remotion-2d",
+  "private": true,
+  "version": "0.1.0",
+  "scripts": {
+    "studio": "remotion studio",
+    "still": "remotion still",
+    "render": "remotion render",
+    "typecheck": "tsc --noEmit"
+  },
+  "dependencies": {
+    "@react-three/fiber": "^9.8.2",
+    "@remotion/cli": "4.0.548",
+    "@remotion/noise": "4.0.548",
+    "@remotion/three": "4.0.548",
+    "react": "^19.3.1",
+    "react-dom": "^19.3.1",
+    "remotion": "4.0.548",
+    "three": "^0.187.0",
+    "zod": "^3.22.3"
+  },
+  "devDependencies": {
+    "@types/react": "^19.3.3",
+    "@types/three": "^0.187.0",
+    "typescript": "^7.0.2"
+  }
+}
